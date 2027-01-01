@@ -26,7 +26,7 @@ I'm a Computer Science student at Cairo University with a strong focus on **AI, 
 - 🧠 Studying deep learning architectures, optimization and the mathematics behind ML.
 - ⚙️ Interested in the engineering beyond the model: APIs, tracking, evaluation, and deployment.
 
-## 🚀 Featured engineering projects
+## 📂 Featured engineering projects
 
 <table>
 <tr>
