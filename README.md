@@ -6,7 +6,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1300&color=A78BFA&center=true&vCenter=true&width=680&lines=Computer+Vision+%26+AI+Engineering;Deep+Learning+%7C+Software+Engineering;Turning+research+into+working+systems;Always+learning.+Always+building." alt="Computer Vision and AI Engineering" />
 </a></p>
 
-Cairo University · Computer Science & Artificial Intelligence
+Student @ Cairo University · Computer Science & Artificial Intelligence
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-Youssef%20Yasser-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://youssefyasser.me/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/youssef-yasser-elhakie/)
