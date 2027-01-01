@@ -1,91 +1,56 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=d16af4&center=true&vCenter=true&width=600&lines=Hi+There!+I'm+Youssef+👋;AI+Engineer+in+the+Making+📒;Problem+Solver+%26+Tech+Explorer+💻;Building+the+Future+with+Code+🔮" alt="Typing SVG" />
+
+<img src="profile.jpg" width="155" alt="Youssef Yasser" />
+
+# Youssef Yasser
+
+**Computer Science · AI Engineering · Computer Vision**
+
+Cairo University | Building practical AI systems from model experiments to end-to-end applications.
+
+[![Email](https://img.shields.io/badge/Contact-Email-2563EB?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:y.yousef312@outlook.com)
+
 </div>
+
+## Selected engineering projects
+
+| Project | Focus | Technology |
+|---|---|---|
+| [TrafficVision](https://github.com/itz-youssef/Trafficvision) | Vehicle tracking, lane counts and traffic analytics | YOLO26 · ByteTrack · AWS SageMaker |
+| [AI Jump Rope Counter](https://github.com/itz-youssef/AI-Jump-Rope-Counter) | Pose-based repetition estimation and motion analysis | YOLO Pose · Signal processing · AWS SageMaker |
+| [OmniTrack](https://github.com/itz-youssef/OmniTracker) | Modular tracking, depth and video analytics dashboard | YOLO · PyTorch · FastAPI · React |
+| [Smart Agriculture](https://github.com/itz-youssef/Smart-Agriculture-Recognition-System) | Plant leaf image classification and inference interface | CNN · PyTorch · Gradio |
+| [Traffic Sign Classifier](https://github.com/itz-youssef/Traffic-Sign-Classifier) | Classical machine learning vs MobileNetV2 | PCA · scikit-learn · PyTorch |
+| [CNN Experiments](https://github.com/itz-youssef/CNN) | Architecture, optimization and transfer-learning experiments | TensorFlow · Keras · CIFAR-10 |
+| [Job Hunter](https://github.com/itz-youssef/Job-Hunter) | Job-search application | See repository |
+| [Arcadia Engine](https://github.com/itz-youssef/The-Arcadia-Engine) | Data structures, graph algorithms and optimization | C++ · Dynamic programming · Hashing |
+| [CPU Scheduling Simulator](https://github.com/itz-youssef/CPU-Schedueler) | Scheduling policies and fixture-based evaluation | Java · Operating systems |
+
+## Technical toolbox
+
+| Area | Tools and concepts |
+|---|---|
+| Languages | Python, C++, Java, TypeScript, JavaScript |
+| AI / ML | PyTorch, TensorFlow, scikit-learn, NumPy, Pandas |
+| Computer vision | YOLO, OpenCV, ByteTrack, pose estimation, transfer learning |
+| Applications | FastAPI, Flask, Angular, React, REST APIs, SQLite |
+| Engineering | Git, GitHub, AWS SageMaker, Docker, data structures and algorithms |
+
+## About this portfolio
+
+The repositories cover learning exercises, team coursework, model comparisons and integrated prototypes. I document how each system works, how to run it, what the recorded results mean and what's still experimental. Start with the selected projects above to see the applied work, or explore the older repositories for the underlying engineering fundamentals.
+
+## GitHub activity
 
 <div align="center">
-  <img src="./profile.jpg" width="250" height="250" style="border-radius: 50%; border: 5px solid #d16af4; box-shadow: 0 0 25px #d16af4;">
-  <br>
-  <br>
-  
-  <a href="mailto:y.yousef312@outlook.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-d16af4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" />
-  </a>
-
-  
+  <img src="https://github-readme-stats.vercel.app/api?username=itz-youssef&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=itz-youssef&layout=compact&theme=tokyonight&hide_border=true" alt="Repository language distribution" />
 </div>
 
-<br>
-
-<h3 align="center">💫 About Me</h3>
-
-<p align="center">
- 🎓 <b>Computer Science Student</b> at Cairo University specializing in <b>Artificial Intelligence</b>.<br>
- I bridge the gap between complex algorithms and real-world applications.<br>
- 🔭 Currently working on <b>Machine Learning Models & System Design</b>.
-</p>
-
-
-
-
-
-<h3 align="center">🛠️ Technical Arsenal</h3>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-
-
-
-<br>
-
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-<img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-
-
-<br>
-
-<img src="https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-
-
-</div>
-
----
-
-<h3 align="center">📊 GitHub Analytics</h3>
-
-<div align="center">
-  <table>
-    <tr>
-      <td>
-        <img height="180" src="https://github-readme-stats.vercel.app/api?username=itz-youssef&show_icons=true&theme=tokyonight&bg_color=1a1b27&title_color=7aa2f7&text_color=a9b1d6&icon_color=7aa2f7&hide_border=true" />
-      </td>
-      <td>
-        <img height="180" src="https://github-readme-streak-stats.herokuapp.com?user=itz-youssef&theme=tokyonight&hide_border=true&background=1a1b27" />
-      </td>
-    </tr>
-  </table>
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=itz-youssef&layout=compact&theme=tokyonight&bg_color=1a1b27&title_color=7aa2f7&text_color=a9b1d6&hide_border=true" />
-</div>
-
-<h3 align="center">🐍 Contributions Snake</h3>
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itz-youssef/itz-youssef/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itz-youssef/itz-youssef/output/github-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/itz-youssef/itz-youssef/output/github-snake.svg" />
+    <img alt="Contribution activity" src="https://raw.githubusercontent.com/itz-youssef/itz-youssef/output/github-snake.svg" />
   </picture>
-</div>
-
-
----
-
-<div align="center">
-   <img src="https://komarev.com/ghpvc/?username=itz-youssef&label=Profile%20Views&color=d16af4&style=flat-square" alt="itz-youssef" />
-
-  <p><i>"The best way to predict the future is to invent it."</i></p>
 </div>
