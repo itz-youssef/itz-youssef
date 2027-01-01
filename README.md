@@ -19,12 +19,16 @@ Cairo University · Computer Science & Artificial Intelligence
 
 ## 👋 A little about me
 
-I'm a Computer Science student at Cairo University with a strong focus on **AI, computer vision, and software engineering**. I enjoy taking a problem from its theoretical foundations to an actual working implementation — whether that's training models, designing algorithms, or building applications around them.
+I'm an **AI & Software Engineer** with hands-on experience designing, developing, and deploying intelligent applications across Machine Learning, Deep Learning, Computer Vision, and Generative AI.
 
-- 🔭 Building computer vision pipelines, ML experiments and intelligent applications.
-- ☁️ Running model inference on AWS SageMaker and exploring cloud-based AI workflows.
-- 🧠 Studying deep learning architectures, optimization and the mathematics behind ML.
-- ⚙️ Interested in the engineering beyond the model: APIs, tracking, evaluation, and deployment.
+My work focuses on building end-to-end AI systems, from model development and optimization to reliable software integration. I work primarily with **Python, PyTorch, and FastAPI**, combining machine learning with software engineering practices.
+
+- **Computer Vision:** Real-time object detection, multi-object tracking, behavioral analysis, and deep learning model optimization.
+- **Generative AI:** LLM-powered applications, Vision-Language Models (VLMs), Retrieval-Augmented Generation (RAG), and AI-driven automation.
+- **MLOps & Cloud AI:** Advancing my expertise in AWS SageMaker, ML pipelines, model lifecycle management, containerization, and scalable deployment.
+- **Engineering:** Practical experience through industry internships and independent projects, with an emphasis on performance, reliability, and maintainability.
+
+I'm currently pursuing a B.Sc. in Computer Science and Artificial Intelligence at **Cairo University (expected graduation: 2027)**, with a long-term focus on AI Engineering, Machine Learning Engineering, and production-grade AI systems.
 
 ## 📂 Featured engineering projects
 
