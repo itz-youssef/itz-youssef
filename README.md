@@ -2,15 +2,16 @@
 
 <img src="./banner.svg" width="100%" alt="Youssef Yasser — AI and Software Engineering" />
 
-<img src="./profile.jpg" width="125" alt="Youssef Yasser" />
+<p align="center"><img src="./profile.jpg" width="110" alt="Youssef Yasser" /></p>
 
-<a href="https://github.com/itz-youssef">
+<p align="center"><a href="https://github.com/itz-youssef">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1300&color=A78BFA&center=true&vCenter=true&width=680&lines=Computer+Vision+%26+AI+Engineering;Deep+Learning+%7C+Software+Engineering;Turning+research+into+working+systems;Always+learning.+Always+building." alt="Computer Vision and AI Engineering" />
-</a>
+</a></p>
 
 Cairo University · Computer Science & Artificial Intelligence
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Youssef%20Yasser-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/itz-youssef/Personal-Portfolio)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Youssef%20Yasser-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://youssefyasser.me/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/youssef-yasser-elhakie/)
 [![Email](https://img.shields.io/badge/CONTACT-Email-0EA5E9?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:y.yousef312@outlook.com)
 [![GitHub](https://img.shields.io/badge/GITHUB-Follow-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/itz-youssef)
 
@@ -131,10 +132,8 @@ I'm a Computer Science student at Cairo University with a strong focus on **AI, 
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=itz-youssef&show_icons=true&theme=tokyonight&hide_border=true&bg_color=101525&title_color=C4B5FD&icon_color=38BDF8&text_color=E2E8F0" alt="GitHub statistics" />
-<img width="49%" src="https://streak-stats.demolab.com?user=itz-youssef&theme=tokyonight&hide_border=true&background=101525&ring=A78BFA&fire=38BDF8&currStreakLabel=C4B5FD" alt="GitHub contribution streak" />
+<img width="75%" src="https://streak-stats.demolab.com?user=itz-youssef&theme=tokyonight&hide_border=true&background=101525&ring=A78BFA&fire=38BDF8&currStreakLabel=C4B5FD" alt="GitHub contribution streak" />
 
-<img width="53%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itz-youssef&layout=compact&theme=tokyonight&hide_border=true&bg_color=101525&title_color=C4B5FD&text_color=E2E8F0" alt="Repository language distribution" />
 
 </div>
 
