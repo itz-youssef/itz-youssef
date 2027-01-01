@@ -2,7 +2,7 @@
 
 <img src="./banner.svg" width="100%" alt="Youssef Yasser — AI and Software Engineering" />
 
-<p align="center"><img src="./profile.jpg" width="110" alt="Youssef Yasser" /></p>
+<p align="center"><img src="./profile.jpg" width="190" alt="Youssef Yasser" /></p>
 
 <p align="center"><a href="https://github.com/itz-youssef">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1300&color=A78BFA&center=true&vCenter=true&width=680&lines=Computer+Vision+%26+AI+Engineering;Deep+Learning+%7C+Software+Engineering;Turning+research+into+working+systems;Always+learning.+Always+building." alt="Computer Vision and AI Engineering" />
